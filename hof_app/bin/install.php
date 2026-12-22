@@ -29,8 +29,8 @@ $tpl = str_replace('SETUP_TOKEN=', 'SETUP_TOKEN=' . $token, $tpl);
 if (in_array('--local', $argv, true)) {
     $repl = [
         'APP_ENV=production' => 'APP_ENV=local',
-        'APP_URL=https://homeoffiesta.my' => 'APP_URL=http://localhost',
-        'APP_HOSTS=homeoffiesta.my,www.homeoffiesta.my' => 'APP_HOSTS=localhost,127.0.0.1',
+        'APP_URL=https://example.com' => 'APP_URL=http://localhost',
+        'APP_HOSTS=example.com,www.example.com' => 'APP_HOSTS=localhost,127.0.0.1',
         'DB_NAME=cpaneluser_hof' => 'DB_NAME=hof_local',
         'DB_USER=cpaneluser_hofapp' => 'DB_USER=root',
         'DB_PASS=CHANGE_ME' => 'DB_PASS=',
@@ -39,7 +39,7 @@ if (in_array('--local', $argv, true)) {
         'TRUST_CLOUDFLARE=true' => 'TRUST_CLOUDFLARE=false',
     ];
     $tpl = strtr($tpl, $repl);
-    $tpl .= "\nAPP_BASE_PATH=/hof/homeoffiesta.my\n";
+    $tpl .= "\nAPP_BASE_PATH=/hof/public\n";
 }
 file_put_contents($env, $tpl, LOCK_EX);
 @chmod($env, 0600);

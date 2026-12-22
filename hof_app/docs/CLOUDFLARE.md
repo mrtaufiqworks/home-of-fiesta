@@ -1,7 +1,7 @@
 # Konfigurasi Cloudflare (Pelan Percuma diutamakan)
 
 ## DNS
-- Nameserver domain → Cloudflare. Rekod `A homeoffiesta.my` dan `CNAME www` → **Proxied (oren)**.
+- Nameserver domain → Cloudflare. Rekod `A example.com` dan `CNAME www` → **Proxied (oren)**.
 - Rekod `mail`, `MX`, `TXT (SPF/DKIM/DMARC)` → **DNS only (kelabu)**.
 - Padam rekod lama yang tidak digunakan (cpanel., webmail. jika tidak perlu) — ia boleh mendedahkan IP asal.
 - **DNSSEC**: DNS → Settings → Enable, kemudian tambah rekod DS di Namecheap (Domain List → Advanced DNS → DNSSEC).
@@ -13,7 +13,7 @@
 
 ## Perlindungan pelayan asal (Free plan + hosting kongsi)
 Namecheap shared tidak membenarkan firewall IP. Kawalan pampasan:
-1. Rules → **Transform Rules → Modify Request Header** → *Set static*: `X-Origin-Auth` = (rentetan rawak 40+ aksara). Expression: `(http.host in {"homeoffiesta.my" "www.homeoffiesta.my"})`.
+1. Rules → **Transform Rules → Modify Request Header** → *Set static*: `X-Origin-Auth` = (rentetan rawak 40+ aksara). Expression: `(http.host in {"example.com" "www.example.com"})`.
 2. Letak nilai sama dalam `.env`: `ORIGIN_SHARED_SECRET=...`. Aplikasi menolak (403) semua permintaan tanpa header ini → akses terus ke IP asal disekat untuk halaman dinamik.
 3. Fail statik (CSS/JS) masih boleh diakses terus — ia awam dan tidak sensitif.
 4. Authenticated Origin Pulls / Cloudflare Tunnel memerlukan kawalan pelayan (VPS) — **tidak tersedia** pada shared hosting.
@@ -37,12 +37,12 @@ Namecheap shared tidak membenarkan firewall IP. Kawalan pampasan:
 - Aplikasi mempunyai had kadar sendiri (OTP, log masuk, muat naik, eksport) yang kekal berkesan walaupun tanpa peraturan ini.
 
 ## Turnstile
-- Dashboard → Turnstile → Add site: hostname `homeoffiesta.my`, Widget mode *Managed*.
+- Dashboard → Turnstile → Add site: hostname `example.com`, Widget mode *Managed*.
 - `.env`: `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `TURNSTILE_MODE=enforce`.
 - Pelayan mengesahkan melalui Siteverify: hostname, action (`otp_request`, `admin_login`), umur token ≤ 5 min dan penggunaan semula.
 
 ## Cloudflare Access (Zero Trust Free ≤ 50 pengguna) — disyorkan untuk /admin
-1. Zero Trust → Access → Applications → Self-hosted: domain `homeoffiesta.my`, path `admin`.
+1. Zero Trust → Access → Applications → Self-hosted: domain `example.com`, path `admin`.
 2. Policy: Allow → Emails (senarai e-mel pentadbir). Identity provider: One-time PIN atau Google (aktifkan MFA/passkey di IdP).
 3. Salin *Application Audience (AUD)* → `.env`: `CF_ACCESS_AUD=...`, `CF_ACCESS_TEAM_DOMAIN=namaanda.cloudflareaccess.com`.
 4. Aplikasi mengesahkan JWT `Cf-Access-Jwt-Assertion` (RS256, iss, aud, exp). Log masuk + MFA aplikasi kekal wajib.

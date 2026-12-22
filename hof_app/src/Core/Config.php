@@ -18,7 +18,7 @@ final class Config
 
     public static function appUrl(): string
     {
-        return rtrim(Env::get('APP_URL', 'https://homeoffiesta.my'), '/');
+        return rtrim(Env::get('APP_URL', 'https://example.com'), '/');
     }
 
     /** Allowed Host header values. */

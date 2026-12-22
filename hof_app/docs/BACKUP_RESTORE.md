@@ -7,7 +7,7 @@
 | Fail persendirian | `~/hof_app/storage/files/` | Harian |
 | Konfigurasi | `~/hof_app/.env` | Setiap perubahan — **simpan berasingan**, luar talian |
 
-Jangan simpan sandaran dalam `homeoffiesta.my/` (web root).
+Jangan simpan sandaran dalam `public/` (web root).
 
 ## 2. Skrip sandaran tersulit (cron harian 3:15 pagi)
 Cipta `~/backup/hof-backup.sh` (chmod 700) dan fail `~/backup/.pass` (frasa laluan panjang, chmod 600):

@@ -27,7 +27,7 @@ Team captains submit a detailed team profile through a multi-step form. Assessor
 ## Project structure
 
 ```
-homeoffiesta.my/   public web root
+public/            public web root
 hof_app/           private application
   bin/             install, migrate and cron commands
   database/        migrations
@@ -46,7 +46,7 @@ git clone <repository-url> C:\xampp\htdocs\zz_hof
 
 1. Start **Apache** and **MySQL** in the XAMPP Control Panel.
 2. Run `zz_setup.bat`. It creates the `zz_hof` database, new local keys and the demo accounts.
-3. Open <http://localhost/zz_hof/homeoffiesta.my/>. The admin area is at `/admin`.
+3. Open <http://localhost/zz_hof/public/>. The admin area is at `/admin`.
 
 ## Demo accounts
 

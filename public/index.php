@@ -4,7 +4,7 @@ declare(strict_types=1);
 /*
  * Home of FIESTA — public front controller.
  * The application code lives ONE LEVEL ABOVE this public folder:
- *   /home/cpaneluser/homeoffiesta.my/  -> this file (public)
+ *   /home/cpaneluser/public/  -> this file (public)
  *   /home/cpaneluser/hof_app/          -> private application (not web-accessible)
  */
 

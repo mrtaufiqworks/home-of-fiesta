@@ -306,8 +306,8 @@ Headless Chrome (Playwright) completed the full captain journey (OTP → 6 steps
 | SMTP delivery, SPF/DKIM/DMARC | Send OTP to Gmail; view *Show original* → all PASS. |
 | SSL Labs | https://www.ssllabs.com/ssltest/ → target A/A+. |
 | Security headers | https://securityheaders.com → target A+ after `HSTS_ENABLED=true`. |
-| Cloudflare config | Verify DNS proxied, Full (strict), WAF/cache rules (CLOUDFLARE.md). `curl -H 'Host: homeoffiesta.my' https://<origin-ip>/` must return 403. |
-| OWASP ZAP | Against a **staging** copy only: `zap-baseline.py -t https://staging.homeoffiesta.my` then authenticated active scan with a test captain. Never scan systems you do not own. |
+| Cloudflare config | Verify DNS proxied, Full (strict), WAF/cache rules (CLOUDFLARE.md). `curl -H 'Host: example.com' https://<origin-ip>/` must return 403. |
+| OWASP ZAP | Against a **staging** copy only: `zap-baseline.py -t https://staging.example.com` then authenticated active scan with a test captain. Never scan systems you do not own. |
 | Backup restore | Follow BACKUP_RESTORE.md §3 on a scratch database; verify a snapshot decrypts. |
 | Authorization boundary | Repeat the IDOR tests with two real test accounts on staging. |
 | Dependency audit | Check GitHub advisories for the libraries in SBOM.md. |

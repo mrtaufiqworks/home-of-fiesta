@@ -1,5 +1,5 @@
 # Draf Notis Privasi
-Teks penuh dipaparkan di `https://homeoffiesta.my/privasi` (fail `views/public/privacy.php`), versi `2026-12-v1` (Admin → Tetapan menyimpan `privacy_version`; naikkan versi jika teks diubah — pengakuan baharu direkodkan pada pengemukaan seterusnya).
+Teks penuh dipaparkan di `https://example.com/privasi` (fail `views/public/privacy.php`), versi `2026-12-v1` (Admin → Tetapan menyimpan `privacy_version`; naikkan versi jika teks diubah — pengakuan baharu direkodkan pada pengemukaan seterusnya).
 
 Meliputi: data dikumpul, tujuan, akses dibenarkan, pemproses pihak ketiga (hos, Cloudflare, e-mel), penyimpanan & keselamatan, tempoh simpanan, pembetulan & pemadaman, pemprosesan rentas sempadan, hubungan privasi.
 

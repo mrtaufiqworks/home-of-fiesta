@@ -36,7 +36,7 @@ if errorlevel 1 ( echo [X] Akaun demo gagal & pause & exit /b 1 )
 if not exist "hof_app\storage\mail_dev" mkdir "hof_app\storage\mail_dev"
 if not exist "hof_app\storage\logs" mkdir "hof_app\storage\logs"
 echo.
-echo SIAP. Pastikan Apache Start, kemudian buka http://localhost/zz_hof/homeoffiesta.my/
+echo SIAP. Pastikan Apache Start, kemudian buka http://localhost/zz_hof/public/
 start "" notepad "%CD%\zz_LOGIN-INFO.txt"
-start "" http://localhost/zz_hof/homeoffiesta.my/
+start "" http://localhost/zz_hof/public/
 pause

@@ -1,6 +1,6 @@
 # Panduan Pentadbir — Team Profiling Management
 
-URL: `https://homeoffiesta.my/admin` (MFA wajib).
+URL: `https://example.com/admin` (MFA wajib).
 
 ## Peranan
 | Peranan | Boleh |
