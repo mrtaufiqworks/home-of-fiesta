@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin
+Disallow: /api/
+Disallow: /fail/
+Disallow: /asf2027/profiling/borang

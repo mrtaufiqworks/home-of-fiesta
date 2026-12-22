@@ -1,0 +1,5 @@
+Letakkan logo rasmi ALL STARS FIESTA di folder ini dengan nama:  asf-logo.png
+(PNG lutsinar disyorkan, sekurang-kurangnya 512 x 512 piksel).
+Sistem akan memaparkannya secara automatik tanpa mengubah warna atau bentuk.
+Jika fail ini tiada, tanda nama teks "ASF" dipaparkan sebagai ganti.
+Fail .txt ini boleh dipadam.

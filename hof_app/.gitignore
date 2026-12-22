@@ -1,0 +1,7 @@
+.env
+storage/files/*
+storage/logs/*
+storage/mail_dev/*
+storage/tmp/*
+storage/cache/*
+!storage/*/.gitkeep

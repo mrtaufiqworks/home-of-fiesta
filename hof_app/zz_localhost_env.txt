@@ -1,0 +1,49 @@
+# Home of FIESTA — LOCALHOST (XAMPP) untuk demo. DATA DUMMY SAHAJA.
+# Semua kunci di bawah ialah kunci BAHARU khas localhost (bukan kunci production).
+# Laman: http://localhost/zz_hof/homeoffiesta.my/
+APP_ENV=local
+APP_DEBUG=true
+APP_URL=http://localhost
+APP_HOSTS=localhost,127.0.0.1
+APP_BASE_PATH=/zz_hof/homeoffiesta.my
+
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_NAME=zz_hof
+DB_USER=root
+DB_PASS=
+
+ENC_KEYS=1:__B64__
+ENC_ACTIVE_KEY=1
+BIDX_KEY=__B64__
+OTP_KEY=__B64__
+APP_SECRET=__B64__
+SETUP_TOKEN=__HEX32__
+
+# Turnstile disimulasi (tiada Cloudflare di localhost)
+TURNSTILE_MODE=test
+TURNSTILE_SITE_KEY=
+TURNSTILE_SECRET_KEY=
+
+TRUST_CLOUDFLARE=false
+ORIGIN_SHARED_SECRET=
+ORIGIN_REQUIRE_CLOUDFLARE=false
+CF_ACCESS_TEAM_DOMAIN=
+CF_ACCESS_AUD=
+
+HSTS_ENABLED=false
+HSTS_MAX_AGE=31536000
+HSTS_SUBDOMAINS=false
+CSP_REPORT_ONLY=false
+
+# Emel tidak dihantar: ditulis ke hof_app/storage/mail_dev
+MAIL_TRANSPORT=file
+SMTP_HOST=
+SMTP_PORT=465
+SMTP_ENCRYPTION=ssl
+SMTP_USER=
+SMTP_PASS=
+MAIL_FROM_ADDRESS=noreply@homeoffiesta.local
+MAIL_FROM_NAME="HOME OF FIESTA (DEMO)"
+MAIL_REPLY_TO=
+MAIL_LOGO_URL=
